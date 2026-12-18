@@ -145,7 +145,11 @@ export default function Home() {
                   </span>
                   <h3>Venue</h3>
                 </div>
-                <p className="card-text">{event.venue.address}</p>
+                <p className="card-text">
+                  {event.venue.name}
+                  <br />
+                  {event.venue.address}
+                </p>
                 <a href={event.venue.mapsUrl} {...ext} className="link-gold">
                   Open in Google Maps <ArrowIcon />
                 </a>

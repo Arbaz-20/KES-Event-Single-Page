@@ -22,6 +22,7 @@ export const event = {
 
   venue: {
     short: "Khar West, Mumbai",
+    name: "Khar Education Society Junior College",
     address:
       "Swami Vivekanand Rd, Khar, Ram Krishna Nagar, Khar West, Mumbai, Maharashtra 400052",
     // Google Maps searches the address and centres the map on these coordinates.
