@@ -35,7 +35,7 @@ export const event = {
   },
 
   links: {
-    register: "https://forms.gle/GvFSF5p6xkMLpxJ29",
+    register: "https://forms.gle/txz3pYtCcvcYaK9w7",
     instagram:
       "https://www.instagram.com/kesjrcollege.commerce?utm_source=qr&dmpr=cGxiNHQ3b2ZkOTk3",
     instagramHandle: "@kesjrcollege.commerce",
